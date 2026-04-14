@@ -1,0 +1,45 @@
+{
+  "name": "yahoo-fantasy-api",
+  "version": "1.0.0",
+  "description": "Yahoo Fantasy Sports API client for Node.js — OAuth 2.0, rate limiting, and CLI tools",
+  "main": "index.js",
+  "bin": {
+    "yahoo-fantasy-api": "cli.js"
+  },
+  "files": [
+    "index.js",
+    "auth.js",
+    "client.js",
+    "cli.js",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "yahoo",
+    "fantasy",
+    "sports",
+    "api",
+    "oauth",
+    "fantasy-sports",
+    "fantasy-baseball",
+    "fantasy-hockey",
+    "fantasy-football"
+  ],
+  "author": "PeregrineCode",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/PeregrineCode/yahoo-fantasy-api.git"
+  },
+  "homepage": "https://github.com/PeregrineCode/yahoo-fantasy-api#readme",
+  "bugs": {
+    "url": "https://github.com/PeregrineCode/yahoo-fantasy-api/issues"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {},
+  "optionalDependencies": {
+    "dotenv": "^17.3.1"
+  }
+}
